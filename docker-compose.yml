@@ -55,6 +55,8 @@ services:
         - VITE_JAVA_API_URL=${VITE_JAVA_API_URL}
     container_name: cdb-frontend
     restart: always
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     ports:
       - "80:80"
       - "443:443"
