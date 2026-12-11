@@ -18,11 +18,11 @@ jobs:
           script: |
             set -e
 
-            if [ ! -d "/root/liquidador_RF" ]; then
-              git clone https://github.com/${{ github.repository }}.git /root/liquidador_RF
+            if [ ! -d "$HOME/liquidador_RF" ]; then
+              git clone https://github.com/${{ github.repository }}.git "$HOME/liquidador_RF"
             fi
 
-            cd /root/liquidador_RF
+            cd "$HOME/liquidador_RF"
 
             git fetch --all
             git reset --hard origin/main
